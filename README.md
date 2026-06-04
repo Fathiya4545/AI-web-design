@@ -15,7 +15,7 @@ Features
 * Calculation history list
 * Responsive and modern UI design
 * Keyboard input support
-* Dark/Light Mode toggle (optional enhancement)
+
 
 Technologies Used
 
